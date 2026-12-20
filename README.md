@@ -1,23 +1,25 @@
 # Hi, I'm Darshan Turakhia
 
-### Fractional CTO. I fix production systems that break at scale.
+### Engineering Manager at Rheo AI · Fractional CTO
 
-12+ years building and running production systems. I write incident stories from real systems: what broke, what I did, what it cost.
+I fix production systems that break at scale. 12+ years building and running production systems, and I write incident stories from real systems: what broke, what I did, what it cost.
 
 [Website](https://darshanturakhia.com) · [Fractional CTO](https://darshanturakhia.com/fractional-cto) · [Nodique](https://nodique.com) · [dev.to](https://dev.to/darshan_turakhia) · [Instagram](https://instagram.com/darshan.codes) · [LinkedIn](https://linkedin.com/in/darshanturakhia)
 
 ## About
 
-- Staff Engineer at [Rheo AI](https://rheo.ai), scaled a 1 to 60 engineering team and shipped products with $M+ revenue
-- Co-founder at [The Appsolutes](https://theappsolutes.com), ₹50L ARR and 80+ apps shipped
+- Started at TCS in 2014 as an Associate Systems Engineer
+- Co-founder at [The Appsolutes](https://theappsolutes.com) since 2015. Delivered client products across web and mobile, grew the team to 10 and revenue to ₹50L ARR
+- Joined Techtinium as an outsourced consultant to [Rheo AI](https://rheo.ai), helped build the Rheo product, then moved to Rheo AI full-time in 2024 as Engineering Manager, where I currently work
 - Built Elasticsearch infrastructure that delivered 12x search performance improvement
 - Chennai, India. Open to remote work.
 
 ## Currently working on
 
-- [Nodique](https://nodique.com), a technical reference for software engineering and AI concepts
-- Anaasa Shivoham, a resort in Tiruvannamalai, with focus on direct bookings
+- [Nodique](https://nodique.com), a technical reference for software engineering and AI concepts, largely automated with content bots I direct
+- [darshanturakhia.com](https://darshanturakhia.com), my portfolio and incident writing, also largely automated
 - Explained Slowly, short animated explainers at [@darshan.codes](https://instagram.com/darshan.codes)
+- A mock trading platform with real-time stock data and virtual currency, so people can test their skills before investing real money
 
 ## Recent writing
 
@@ -29,4 +31,4 @@ More at [darshanturakhia.com/blog](https://darshanturakhia.com/blog) and [dev.to
 
 ## Stack
 
-TypeScript, Node.js, React, Next.js, PostgreSQL, Elasticsearch, Redis, AWS, Docker, Kubernetes.
+React, Next.js, React Native, Node.js, TypeScript, Python, PHP, PostgreSQL, MySQL, Elasticsearch, Redis, Shopify, AWS, DigitalOcean, Docker, Kubernetes, Figma, Claude, ChatGPT.
